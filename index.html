@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <link rel="icon" type="image/svg+xml" href="/logos/app-logo.svg" />
+    <title>NexoraTalk</title>
+  </head>
+  <body>
+    <div id="app"><div style="padding:40px 20px;text-align:center;font-family:sans-serif;color:#0f172a"><div style="font-size:40px">💬</div><div style="font-weight:800;font-size:17px;margin-top:8px">NexoraTalk</div><div style="color:#7a7264;font-size:13px;margin-top:4px">Memuat NexoraTalk…</div></div></div>
+    <script>
+      window.addEventListener("error", function (e) {
+        var app = document.getElementById("app");
+        if (app && app.textContent.indexOf("Memuat NexoraTalk") >= 0) {
+          app.innerHTML = '<div style="padding:28px 20px;text-align:center;font-family:sans-serif"><div style="font-size:40px">💬</div><div style="font-weight:800;font-size:17px;margin:10px 0 6px">NexoraTalk</div><div style="color:#666;font-size:13px">Terjadi kesalahan saat membuka aplikasi.</div><button onclick="location.reload()" style="margin-top:16px;padding:10px 22px;border-radius:12px;border:0;background:#2f6fde;color:#fff;font-weight:700">Muat ulang</button></div>';
+        }
+      });
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

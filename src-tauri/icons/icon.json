@@ -1,0 +1,5 @@
+{
+  "default": "../../public/logos/theme-teal.svg",
+  "bg_color": "#12151F",
+  "android_fg": "android-foreground.svg"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Tentang Nexora",
+  "subtitle": "Pengelola banyak akun dalam satu aplikasi — Muse, ChatGPT, Claude, Meta AI, Grok, Perplexity, Copilot, Poe, DeepSeek, WhatsApp, WhatsApp Bisnis, Telegram, Instagram, Facebook, TikTok, X, dan lainnya",
+  "version": "1.1.1",
+  "aboutText": "Nexora adalah fork dari proyek open source multi-agent-account-manager oleh ldjx7, berlisensi Apache-2.0. Dimodifikasi untuk Nexora Paper: tambah provider ChatGPT, Claude, Meta AI, Grok, Perplexity, Copilot, Poe, DeepSeek, WhatsApp, WhatsApp Bisnis, Telegram, Instagram, Facebook, TikTok, X dan bahasa Indonesia.",
+  "lynkUrl": "https://lynk.id/nexorapaper",
+  "instagramUrl": "https://instagram.com/nexorapaper",
+  "telegramUrl": "https://t.me/+266Q0t8zab04OTVl",
+  "updatedAt": "2026-12-05",
+  "telegramProfileUrl": "https://t.me/NexoraPaper",
+  "originUrl": "https://github.com/ldjx7/multi-agent-account-manager"
+}
