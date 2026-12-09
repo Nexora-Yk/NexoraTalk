@@ -1,0 +1,10 @@
+SatuAkunKu
+Copyright 2026 Nexora Paper
+
+This product includes software developed as part of the
+multi-agent-account-manager project (https://github.com/ldjx7/multi-agent-account-manager),
+Copyright ldjx7 and contributors, licensed under the Apache License, Version 2.0.
+
+Modifications in this fork: rebranding to SatuAkunKu, additional built-in
+providers (ChatGPT, Gemini, Gmail), Indonesian localization, new icon,
+disabled upstream update channel, and a new Android signing identity.
