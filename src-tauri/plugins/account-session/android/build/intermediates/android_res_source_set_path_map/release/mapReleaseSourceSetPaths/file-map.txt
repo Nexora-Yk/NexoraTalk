@@ -1,0 +1,9 @@
+com.ldjx.accountmanager.session.tauri-plugin-account-session-pngs-0 /home/hatch/workspace/nexoratalk/src-tauri/plugins/account-session/android/build/generated/res/pngs/release
+com.ldjx.accountmanager.session.tauri-plugin-account-session-updated_navigation_xml-1 /home/hatch/workspace/nexoratalk/src-tauri/plugins/account-session/android/build/generated/updated_navigation_xml/release
+com.ldjx.accountmanager.session.tauri-plugin-account-session-mergeReleaseResources-2 /home/hatch/workspace/nexoratalk/src-tauri/plugins/account-session/android/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.ldjx.accountmanager.session.tauri-plugin-account-session-mergeReleaseResources-3 /home/hatch/workspace/nexoratalk/src-tauri/plugins/account-session/android/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.ldjx.accountmanager.session.tauri-plugin-account-session-release-4 /home/hatch/workspace/nexoratalk/src-tauri/plugins/account-session/android/build/intermediates/merged_res/release/mergeReleaseResources
+com.ldjx.accountmanager.session.tauri-plugin-account-session-release-5 /home/hatch/workspace/nexoratalk/src-tauri/plugins/account-session/android/build/intermediates/packaged_res/release/packageReleaseResources
+com.ldjx.accountmanager.session.tauri-plugin-account-session-main-6 /home/hatch/workspace/nexoratalk/src-tauri/plugins/account-session/android/src/main/res
+com.ldjx.accountmanager.session.tauri-plugin-account-session-release-7 /home/hatch/workspace/nexoratalk/src-tauri/plugins/account-session/android/src/release/res
+gradleHome-0 /home/hatch/workspace/tools/gradle-home

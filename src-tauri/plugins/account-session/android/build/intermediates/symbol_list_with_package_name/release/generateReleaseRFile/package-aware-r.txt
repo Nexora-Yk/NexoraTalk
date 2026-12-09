@@ -1,0 +1,2 @@
+com.ldjx.accountmanager.session
+xml maam_network_security_config
