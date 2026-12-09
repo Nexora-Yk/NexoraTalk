@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-check-exit-ip"
+description = "Enables the check_exit_ip command without any pre-configured scope."
+commands.allow = ["check_exit_ip"]
+
+[[permission]]
+identifier = "deny-check-exit-ip"
+description = "Denies the check_exit_ip command without any pre-configured scope."
+commands.deny = ["check_exit_ip"]

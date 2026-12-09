@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-recognize-speech-once"
+description = "Enables the recognize_speech_once command without any pre-configured scope."
+commands.allow = ["recognize_speech_once"]
+
+[[permission]]
+identifier = "deny-recognize-speech-once"
+description = "Denies the recognize_speech_once command without any pre-configured scope."
+commands.deny = ["recognize_speech_once"]

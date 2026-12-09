@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-recall-direct-message"
+description = "Enables the recall_direct_message command without any pre-configured scope."
+commands.allow = ["recall_direct_message"]
+
+[[permission]]
+identifier = "deny-recall-direct-message"
+description = "Denies the recall_direct_message command without any pre-configured scope."
+commands.deny = ["recall_direct_message"]

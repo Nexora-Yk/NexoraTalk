@@ -1,0 +1,9 @@
+app.tauri.tauri-android-pngs-0 /home/hatch/workspace/tools/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-2.12.6/mobile/android/build/generated/res/pngs/release
+app.tauri.tauri-android-updated_navigation_xml-1 /home/hatch/workspace/tools/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-2.12.6/mobile/android/build/generated/updated_navigation_xml/release
+app.tauri.tauri-android-mergeReleaseResources-2 /home/hatch/workspace/tools/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-2.12.6/mobile/android/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+app.tauri.tauri-android-mergeReleaseResources-3 /home/hatch/workspace/tools/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-2.12.6/mobile/android/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+app.tauri.tauri-android-release-4 /home/hatch/workspace/tools/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-2.12.6/mobile/android/build/intermediates/merged_res/release/mergeReleaseResources
+app.tauri.tauri-android-release-5 /home/hatch/workspace/tools/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-2.12.6/mobile/android/build/intermediates/packaged_res/release/packageReleaseResources
+app.tauri.tauri-android-main-6 /home/hatch/workspace/tools/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-2.12.6/mobile/android/src/main/res
+app.tauri.tauri-android-release-7 /home/hatch/workspace/tools/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-2.12.6/mobile/android/src/release/res
+gradleHome-0 /home/hatch/workspace/tools/gradle-home
