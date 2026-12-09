@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-export-talk-backup"
+description = "Enables the export_talk_backup command without any pre-configured scope."
+commands.allow = ["export_talk_backup"]
+
+[[permission]]
+identifier = "deny-export-talk-backup"
+description = "Denies the export_talk_backup command without any pre-configured scope."
+commands.deny = ["export_talk_backup"]
